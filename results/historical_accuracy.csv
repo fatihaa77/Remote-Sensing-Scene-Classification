@@ -1,0 +1,7 @@
+model,reported_test_accuracy_percent,test_samples,notebook
+EfficientNet-B3,99.52,1050,notebooks/efficientnet-b3.ipynb
+ConvNeXt,99.33,1050,notebooks/convnext.ipynb
+RegNetY-8GF,99.33,1050,notebooks/regnety-8gf.ipynb
+Swin Transformer,98.95,1050,notebooks/swin-vit.ipynb
+DenseNet121,98.1,1050,notebooks/densenet121.ipynb
+ResNet50,94.22,1575,notebooks/resnet50.ipynb
